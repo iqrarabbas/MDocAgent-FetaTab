@@ -1,0 +1,102 @@
+﻿<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width">
+    <title>FetaTab | Agent comparison</title><style>body{font:17px/1.55 system-ui;background:#eef5f4;color:#183344;max-width:960px;margin:4% auto;padding:1rem}
+    article,table{background:white;padding:1.5rem;border-radius:16px;margin:1rem 0;width:100%;box-sizing:border-box}
+    th,td{text-align:left;padding:.5rem}a,summary{color:#066958;cursor:pointer}p{white-space:pre-wrap}</style>
+    <a href="FetaTab/results.json">Retrieval results</a><h1>FetaTab · Gemini answers</h1><h2>Ten-question experiment · 12/20 combinations completed</h2>gemini-3.5-flash-lite · One model plays five roles. General is the single-call baseline. Summary combines the agents' findings. Exact match ignores case and punctuation. Token F1 measures word overlap with the reference, not factual correctness.<h2>Shared critical feedback</h2><p>BM25 ranks pages. Both modalities use the same pages. Top 1 uses one page and Top 4 uses four. Bars show average token F1.</p><article><b>Top 1 &middot; 6 questions &middot; +15.1 percentage points</b><p>General &nbsp; 35.0%</p><div style="background:#eee"><div style="height:15px;width:35.006%;background:#516ba5"></div></div><p>Summary &nbsp; 50.1%</p><div style="background:#eee"><div style="height:15px;width:50.072%;background:#007968"></div></div></article><article><b>Top 4 &middot; 6 questions &middot; +13.0 percentage points</b><p>General &nbsp; 57.8%</p><div style="background:#eee"><div style="height:15px;width:57.796%;background:#516ba5"></div></div><p>Summary &nbsp; 70.8%</p><div style="background:#eee"><div style="height:15px;width:70.825%;background:#007968"></div></div></article><table><tr><th>Pages</th><th>Answer</th><th>Count</th><th>Exact match</th><th>F1</th></tr><tr><td>Top 1</td><td>General</td><td>6</td><td>0.0%</td><td>35.0%</td></tr><tr><td>Top 1</td><td>Summary</td><td>6</td><td>0.0%</td><td>50.1%</td></tr><tr><td>Top 4</td><td>General</td><td>6</td><td>0.0%</td><td>57.8%</td></tr><tr><td>Top 4</td><td>Summary</td><td>6</td><td>0.0%</td><td>70.8%</td></tr></table><article>Top 1 · Ben Platt (actor).pdf · Pages [4]
+        <h3>When and in what play did Platt appear at the Music Box Theatre?</h3><b>Final answer</b><p>Platt appeared in the play *Dear Evan Hansen* at the Music Box Theatre in 2016–2017.</p>
+        <b>Dataset reference</b><p>In 2016 and 2017, Platt played in Dear Evan Hansen on Broadway at the Music Box Theatre.</p><details><summary>Show agent responses</summary><b>General</b><p>Insufficient evidence.</p><b>Critical</b><p>Page 4, Theatre credits table: Platt appeared in *Dear Evan Hansen* as Evan Hansen at the Music Box Theatre in 2016–2017.</p><b>Text</b><p>Based on the provided document, Platt appeared in the play *Dear Evan Hansen* at the Music Box Theatre in 2016–2017 (Page 4).
+
+**Proposed Answer:**
+In 2016–2017, Platt appeared in the play *Dear Evan Hansen* at the Music Box Theatre.</p><b>Image</b><p>Based on the provided evidence on Page 4 (Theatre credits table), Platt appeared in *Dear Evan Hansen* at the Music Box Theatre in **2016–2017**.
+
+* Citations: Page 4</p><b>Summary</b><p>Platt appeared in the play *Dear Evan Hansen* at the Music Box Theatre in 2016–2017.</p></details></article><article>Top 4 · Ben Platt (actor).pdf · Pages [4, 2, 10, 3]
+        <h3>When and in what play did Platt appear at the Music Box Theatre?</h3><b>Final answer</b><p>Platt appeared in *Dear Evan Hansen* at the Music Box Theatre from 2016 to 2017.</p>
+        <b>Dataset reference</b><p>In 2016 and 2017, Platt played in Dear Evan Hansen on Broadway at the Music Box Theatre.</p><details><summary>Show agent responses</summary><b>General</b><p>Platt appeared in *Dear Evan Hansen* at the Music Box Theatre from 2016 to 2017.</p><b>Critical</b><p>Based on the supplied evidence (Page 4, Theatre credits table, and Page 2, Career section), Platt appeared in the play *Dear Evan Hansen* at the Music Box Theatre from **2016–2017** (specifically beginning in December 2016 through November 19, 2017).</p><b>Text</b><p>Based on the supplied evidence (Page 4 and Page 2), Platt appeared in the musical ***Dear Evan Hansen*** at the Music Box Theatre from **2016–2017** (originating the title role beginning in December 2016 and playing his final performance on November 19, 2017) [Page 2, 4].</p><b>Image</b><p>Based on the supplied evidence (specifically Page 2 and Page 4), Platt appeared in the play *Dear Evan Hansen* at the Music Box Theatre from **2016–2017** (originating the role in December 2016). 
+
+* **Play:** *Dear Evan Hansen*
+* **When:** 2016–2017 (December 2016 through November 19, 2017)
+* **Venue:** Music Box Theatre (Pages 2, 4)</p><b>Summary</b><p>Platt appeared in *Dear Evan Hansen* at the Music Box Theatre from 2016 to 2017.</p></details></article><article>Top 1 · Ben Platt (actor).pdf · Pages [4]
+        <h3>Which role did Ben Platt play at the Second Stage Theatre in 2016?</h3><b>Final answer</b><p>Ben Platt played the role of Evan Hansen at the Second Stage Theatre in 2016.</p>
+        <b>Dataset reference</b><p>In 2016, Platt played the role of Evan Hansen at Second Stage Theatre.</p><details><summary>Show agent responses</summary><b>General</b><p>Ben Platt played the role of Evan Hansen in *Dear Evan Hansen* at the Second Stage Theatre in 2016.</p><b>Critical</b><p>Page 4, Theatre credits table, row 10 (Year: 2016, Production: *Dear Evan Hansen*, Venue: Second Stage Theatre, Notes: Off-Broadway). 
+Role: Evan Hansen. 
+Fact check verified.</p><b>Text</b><p>Based on the provided document on Page 4, Ben Platt played the role of **Evan Hansen** in the production *Dear Evan Hansen* at the Second Stage Theatre in 2016.
+
+**Citation:** Page 4
+**Proposed Answer:** Evan Hansen</p><b>Image</b><p>Based on the provided evidence on page 4 in the &quot;Theatre credits&quot; table, in 2016 Ben Platt played the role of **Evan Hansen** in the production *Dear Evan Hansen* at the **Second Stage Theatre**.
+
+* **Page:** 4
+* **Proposed Answer:** Evan Hansen</p><b>Summary</b><p>Ben Platt played the role of Evan Hansen at the Second Stage Theatre in 2016.</p></details></article><article>Top 4 · Ben Platt (actor).pdf · Pages [4, 2, 10, 9]
+        <h3>Which role did Ben Platt play at the Second Stage Theatre in 2016?</h3><b>Final answer</b><p>Ben Platt played Evan Hansen at the Second Stage Theatre in 2016 .</p>
+        <b>Dataset reference</b><p>In 2016, Platt played the role of Evan Hansen at Second Stage Theatre.</p><details><summary>Show agent responses</summary><b>General</b><p>Ben Platt played Evan Hansen in *Dear Evan Hansen* at the Second Stage Theatre in 2016.</p><b>Critical</b><p>Based on Page 4 (Theatre credits table) and Page 2 (Career section), Ben Platt played the role of **Evan Hansen** in the production ***Dear Evan Hansen*** at the Second Stage Theatre in 2016.</p><b>Text</b><p>Based on  Page 4, Ben Platt played the role of **Evan Hansen** in the production ***Dear Evan Hansen*** at the Second Stage Theatre in 2016.</p><b>Image</b><p>Based on the theatre credits table on Page 4 and the career details on Page 2, Ben Platt played the role of **Evan Hansen** in the production ***Dear Evan Hansen*** at the Second Stage Theatre in 2016. 
+
+* **Citations:** Page 4, Page 2</p><b>Summary</b><p>Ben Platt played Evan Hansen at the Second Stage Theatre in 2016 .</p></details></article><article>Top 1 · List of French monarchs.pdf · Pages [15]
+        <h3>What year did Philip I the Amorous become King of the Franks, what year did that run end, and what number king was he?</h3><b>Final answer</b><p>Philip I the Amorous became King of the Franks in 1060, his run ended in 1108, and there is insufficient evidence to determine what number king he was.</p>
+        <b>Dataset reference</b><p>Philip I the Amorous, was King of the Franks from 1060 to 1108, the fourth from the House of Capet.</p><details><summary>Show agent responses</summary><b>General</b><p>Philip I the Amorous became King of the Franks in 1060, his run ended in 1108, and the provided evidence does not state what number king he was.</p><b>Critical</b><p>Page 15, row 4 (Philip I the Amorous): King from 4 August 1060, until 29 July 1108. 
+
+ Missing fact: The supplied evidence does not state what number king he was.</p><b>Text</b><p>Based on the provided evidence from Page 15, Philip I the Amorous became King of the Franks on 4 August 1060 and that run ended on 29 July 1108. However, the supplied evidence does not state what number king he was.
+
+* **King from:** 4 August 1060 (Page 15)
+* **King until:** 29 July 1108 (Page 15)
+* **Number king:** Insufficient evidence (Page 15)</p><b>Image</b><p>Based on the provided image (Page 15):
+
+* **Start year:** 1060 (specifically 4 August 1060)
+* **End year:** 1108 (specifically 29 July 1108)
+* **King number:** Insufficient evidence (the table lists his name, dates, and relationship, but does not provide an ordinal number for him).
+
+**Citation:** Page 15</p><b>Summary</b><p>Philip I the Amorous became King of the Franks in 1060, his run ended in 1108, and there is insufficient evidence to determine what number king he was.</p></details></article><article>Top 4 · List of French monarchs.pdf · Pages [15, 4, 21, 16]
+        <h3>What year did Philip I the Amorous become King of the Franks, what year did that run end, and what number king was he?</h3><b>Final answer</b><p>Philip I the Amorous became King of the Franks in 1060, his run ended in 1108, and there is insufficient evidence for his overall ordinal king number.</p>
+        <b>Dataset reference</b><p>Philip I the Amorous, was King of the Franks from 1060 to 1108, the fourth from the House of Capet.</p><details><summary>Show agent responses</summary><b>General</b><p>Philip I the Amorous became King of the Franks in 1060, his reign ended in 1108 , and he was the fourth king listed in that table.</p><b>Critical</b><p>Insufficient evidence. 
+
+**Review of Draft:**
+* **Source:** Page 15, table rows 1-6.
+* **Facts verified:** Philip I the Amorous became King of the Franks in 1060 (4 August 1060) and his reign ended in 1108 (29 July 1108).
+* **Missing Facts:** The supplied documents do not state what &quot;number king&quot; he was overall in the monarchy; he is the 4th king listed in the specific table on Page 15, but this is insufficient to determine his ordinal number as monarch overall.</p><b>Text</b><p>Based on the supplied text (Page 15), Philip I the Amorous became King of the Franks on 4 August 1060, and his run ended on 29 July 1108. 
+
+Regarding what number king he was, the provided documents contain insufficient evidence to determine his overall ordinal number as monarch.
+
+* **King from:** 4 August 1060 (Page 15)
+* **King until:** 29 July 1108 (Page 15)
+* **King number:** Insufficient evidence</p><b>Image</b><p>Based on the provided evidence on Page 15:
+
+* **Start year:** 1060 (4 August 1060)
+* **End year:** 1108 (29 July 1108)
+* **King number:** Insufficient evidence (the table lists him as the 4th entry starting from Hugh Capet, but the documents do not state his overall ordinal number as king).
+
+**Citations:** Page 15</p><b>Summary</b><p>Philip I the Amorous became King of the Franks in 1060, his run ended in 1108, and there is insufficient evidence for his overall ordinal king number.</p></details></article><article>Top 1 · List of French monarchs.pdf · Pages [14]
+        <h3>During which years was Henry I king of the franks and which House of Capet lineage number was he?</h3><b>Final answer</b><p>Insufficient evidence.</p>
+        <b>Dataset reference</b><p>Henry I was King of the Franks from 1031 to 1060, the third from the House of Capet.</p><details><summary>Show agent responses</summary><b>General</b><p>Insufficient evidence.</p><b>Critical</b><p>Insufficient evidence. Page 14 mentions Henry  VI of England, but does not provide the years for Henry I or his House of Capet lineage number.</p><b>Text</b><p>Insufficient evidence.</p><b>Image</b><p>Insufficient evidence (Page 14 mentions Henry VI and the House of Capet 987–1328, but does not state  the years Henry I was king or his lineage number).</p><b>Summary</b><p>Insufficient evidence.</p></details></article><article>Top 4 · List of French monarchs.pdf · Pages [14, 21, 2, 15]
+        <h3>During which years was Henry I king of the franks and which House of Capet lineage number was he?</h3><b>Final answer</b><p>Henry I was king of the Franks from 1031 to 1060 and was the 3rd monarch in the House of Capet lineage.</p>
+        <b>Dataset reference</b><p>Henry I was King of the Franks from 1031 to 1060, the third from the House of Capet.</p><details><summary>Show agent responses</summary><b>General</b><p>Insufficient evidence.</p><b>Critical</b><p>Insufficient evidence.</p><b>Text</b><p>Based  on the provided text (specifically page 15), Henry I was king from 20 July 1031 to 4 August 1060. However, the text does not state his House of Capet lineage number. 
+
+Insufficient evidence.</p><b>Image</b><p>Based on the provided document (Page 15), Henry I was king of the Franks from 20 July 1031 to 4 August 1060 (Page 15). Regarding his House of Capet lineage number, looking at the table of monarchs under the House of Capet starting from Hugh Capet, Henry I is the 3rd listed monarch in the sequence (following Hugh Capet and Robert II the Pious) (Page 15). 
+
+* **Years as King of the Franks:** 20 July 1031 – 4 August 1060 (Page 15)
+* **House of Capet Lineage Number:** 3rd monarch (Page 15)</p><b>Summary</b><p>Henry I was king of the Franks from 1031 to 1060 and was the 3rd monarch in the House of Capet lineage.</p></details></article><article>Top 1 · List of French monarchs.pdf · Pages [25]
+        <h3>Who was the son of Louis X?</h3><b>Final answer</b><p>Insufficient evidence.</p>
+        <b>Dataset reference</b><p>John I (15–20 November 1316), called the Posthumous, was King of France and Navarre, as the son and successor of Louis X.</p><details><summary>Show agent responses</summary><b>General</b><p>Insufficient evidence.</p><b>Critical</b><p>Insufficient evidence. Page 25 mentions Louis XVIII, Charles X, Louis XIX (son of Charles X), and  Henry V (grandson of Charles X), but contains no information regarding Louis X or his son.</p><b>Text</b><p>Insufficient evidence.</p><b>Image</b><p>Insufficient evidence.</p><b>Summary</b><p>Insufficient evidence.</p></details></article><article>Top 4 · List of French monarchs.pdf · Pages [25, 17, 26, 1]
+        <h3>Who was the son of Louis X?</h3><b>Final answer</b><p>The son of Louis X was John I the Posthumous.</p>
+        <b>Dataset reference</b><p>John I (15–20 November 1316), called the Posthumous, was King of France and Navarre, as the son and successor of Louis X.</p><details><summary>Show agent responses</summary><b>General</b><p>John  I the Posthumous was the son of Louis X.</p><b>Critical</b><p>Based on the provided document (Page 17, table), the son of Louis X was John I the Posthumous (Jean).</p><b>Text</b><p>Based on the provided evidence (Page 17), the son of Louis X was John I the Posthumous (Jean).
+
+**Proposed Answer:**
+John I the Posthumous (Jean) (Page 17)</p><b>Image</b><p>Based on the table on  Page 17, the son of Louis X was **John I the Posthumous** (Jean).
+
+**Citation:** Page 17</p><b>Summary</b><p>The son of Louis X was John I the Posthumous.</p></details></article><article>Top 1 · List of French monarchs.pdf · Pages [15]
+        <h3>Who was King of the Franks from 1108 to 1137?</h3><b>Final answer</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137.</p>
+        <b>Dataset reference</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137, the fifth from the House of Capet.</p><details><summary>Show agent responses</summary><b>General</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137.</p><b>Critical</b><p>**Critical Review:**
+- **Evidence Source:** Page 15, Table row 5 (Louis VI the Fat).
+- **Verification:** Row 5 lists Name: &quot;Louis VI the Fat&quot;, King from: &quot;29 July 1108&quot;, King until: &quot;1 August 1137&quot;, Title: &quot;King of the Franks (Roi des Francs)&quot;.
+- **Missing Facts:** None.
+- **Word count:** 42 words. 
+
+Draft is accurate and fully supported by Page 15.</p><b>Text</b><p>Based on the provided evidence, Louis VI the Fat was King of the Franks from 29 July 1108 to 1 August 1137 (Page 15).
+
+**Proposed Answer:**
+Louis VI the Fat</p><b>Image</b><p>Based on Page 15, the King of the Franks from 29 July 1108 to 1 August 1137 (approx. 1108 to 1137) was **Louis VI the Fat**.
+
+* **Cite:** Page 15
+* **Answer:** Louis VI the Fat</p><b>Summary</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137.</p></details></article><article>Top 4 · List of French monarchs.pdf · Pages [15, 10, 5, 12]
+        <h3>Who was King of the Franks from 1108 to 1137?</h3><b>Final answer</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137.</p>
+        <b>Dataset reference</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137, the fifth from the House of Capet.</p><details><summary>Show agent responses</summary><b>General</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137 .</p><b>Critical</b><p>Page 15, Table row 5 (Louis VI the Fat), Columns &quot;Name&quot;, &quot;King from&quot;, &quot;King until&quot;: Louis VI the Fat was King of the Franks from 29 July 1108 to 1 August 1137.</p><b>Text</b><p>Based on Page 15, Louis VI the Fat was King of the Franks from 29 July 1108 to 1 August 1 137 (Page 15).
+
+**Proposed Answer:**
+Louis VI the Fat (Page 15).</p><b>Image</b><p>Based on Page 15, Louis VI the Fat was King of the Franks from 29 July 1108 to 1 August 1137.</p><b>Summary</b><p>Louis VI the Fat was King of the Franks from 1108 to 1137.</p></details></article>

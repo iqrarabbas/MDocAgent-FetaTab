@@ -1,0 +1,169 @@
+{
+  "metrics": {
+    "first_page": 0.5699062049062049,
+    "top1": 0.7920400432900433,
+    "top4": 0.9608333333333333
+  },
+  "results": [
+    {
+      "doc_id": "Ben Platt (actor).pdf",
+      "q_uid": "14717",
+      "question": "When and in what play did Platt appear at the Music Box Theatre?",
+      "answer": "In 2016 and 2017, Platt played in Dear Evan Hansen on Broadway at the Music Box Theatre.",
+      "doc_url": "http://en.wikipedia.org/wiki/Ben_Platt_(actor)",
+      "pages": [
+        4,
+        2,
+        10,
+        3
+      ],
+      "first_page": 0.6363636363636364,
+      "top1": 0.9090909090909091,
+      "top4": 1.0
+    },
+    {
+      "doc_id": "Ben Platt (actor).pdf",
+      "q_uid": "16743",
+      "question": "Which role did Ben Platt play at the Second Stage Theatre in 2016?",
+      "answer": "In 2016, Platt played the role of Evan Hansen at Second Stage Theatre.",
+      "doc_url": "http://en.wikipedia.org/wiki/Ben_Platt_(actor)",
+      "pages": [
+        4,
+        2,
+        10,
+        9
+      ],
+      "first_page": 0.3333333333333333,
+      "top1": 0.8888888888888888,
+      "top4": 1.0
+    },
+    {
+      "doc_id": "List of French monarchs.pdf",
+      "q_uid": "19148",
+      "question": "What year did Philip I the Amorous become King of the Franks, what year did that run end, and what number king was he?",
+      "answer": "Philip I the Amorous, was King of the Franks from 1060 to 1108, the fourth from the House of Capet.",
+      "doc_url": "http://en.wikipedia.org/wiki/List_of_French_monarchs",
+      "pages": [
+        15,
+        4,
+        21,
+        16
+      ],
+      "first_page": 0.6,
+      "top1": 0.8,
+      "top4": 1.0
+    },
+    {
+      "doc_id": "List of French monarchs.pdf",
+      "q_uid": "18732",
+      "question": "During which years was Henry I king of the franks and which House of Capet lineage number was he?",
+      "answer": "Henry I was King of the Franks from 1031 to 1060, the third from the House of Capet.",
+      "doc_url": "http://en.wikipedia.org/wiki/List_of_French_monarchs",
+      "pages": [
+        14,
+        21,
+        2,
+        15
+      ],
+      "first_page": 0.5555555555555556,
+      "top1": 0.4444444444444444,
+      "top4": 1.0
+    },
+    {
+      "doc_id": "List of French monarchs.pdf",
+      "q_uid": "19108",
+      "question": "Who was the son of Louis X?",
+      "answer": "John I (15\u201320 November 1316), called the Posthumous, was King of France and Navarre, as the son and successor of Louis X.",
+      "doc_url": "http://en.wikipedia.org/wiki/List_of_French_monarchs",
+      "pages": [
+        25,
+        17,
+        26,
+        1
+      ],
+      "first_page": 0.4,
+      "top1": 0.5333333333333333,
+      "top4": 0.9333333333333333
+    },
+    {
+      "doc_id": "List of French monarchs.pdf",
+      "q_uid": "20903",
+      "question": "Who was King of the Franks from 1108 to 1137?",
+      "answer": "Louis VI the Fat was King of the Franks from 1108 to 1137, the fifth from the House of Capet.",
+      "doc_url": "http://en.wikipedia.org/wiki/List_of_French_monarchs",
+      "pages": [
+        15,
+        10,
+        5,
+        12
+      ],
+      "first_page": 0.4,
+      "top1": 0.8,
+      "top4": 0.8
+    },
+    {
+      "doc_id": "Local governance in Kerala.pdf",
+      "q_uid": "8076",
+      "question": "How many of each type of local government are in the Indian state of Kerala?",
+      "answer": "Kerala has 941 Grama panchayats, 152 Block Panchayats, 14 District Panchayats, 87 Municipalities, 6 Corporations and a total of 1200 Local Government.",
+      "doc_url": "http://en.wikipedia.org/wiki/Local_governance_in_Kerala",
+      "pages": [
+        2,
+        1,
+        3,
+        6
+      ],
+      "first_page": 1.0,
+      "top1": 0.9375,
+      "top4": 1.0
+    },
+    {
+      "doc_id": "Achaemenid Empire.pdf",
+      "q_uid": "9546",
+      "question": "Who succeeded Artaxerxes II?",
+      "answer": "In 358 BC Artaxerxes II was succeeded by Artaxerxes III.",
+      "doc_url": "http://en.wikipedia.org/wiki/Achaemenid_Empire",
+      "pages": [
+        10,
+        8,
+        11,
+        13
+      ],
+      "first_page": 0.16666666666666666,
+      "top1": 1.0,
+      "top4": 1.0
+    },
+    {
+      "doc_id": "Erika Jayne.pdf",
+      "q_uid": "18",
+      "question": "Did Jayne make into the top of any ranking by Billboard in 2016?",
+      "answer": "Jayne was named the third \"Next Big Sound\" by Billboard in 2016.",
+      "doc_url": "http://en.wikipedia.org/wiki/Erika_Jayne",
+      "pages": [
+        11,
+        8,
+        6,
+        5
+      ],
+      "first_page": 0.75,
+      "top1": 0.75,
+      "top4": 0.875
+    },
+    {
+      "doc_id": "Love Island (series 1).pdf",
+      "q_uid": "21607",
+      "question": "Which couples made it to the end of Love Island (series 1) and who won?",
+      "answer": "Love Island (series 1) was won by Jess and Max, beating Hannah and Jon, Lauren and Josh and Cally and Luis.",
+      "doc_url": "http://en.wikipedia.org/wiki/Love_Island_(series_1)",
+      "pages": [
+        1,
+        4,
+        5,
+        2
+      ],
+      "first_page": 0.8571428571428571,
+      "top1": 0.8571428571428571,
+      "top4": 1.0
+    }
+  ]
+}

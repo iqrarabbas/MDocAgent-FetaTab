@@ -1,0 +1,16 @@
+.env*
+*.key
+.venv/
+__pycache__/
+runtime/
+FetaTab/agent_cache/
+FetaTab/pages/
+FetaTab/documents/
+FetaTab/Agents*.json
+pages/
+feta.json
+MDocAgent.pdf
+sample.json
+ranked.json
+run.json
+*.zip
